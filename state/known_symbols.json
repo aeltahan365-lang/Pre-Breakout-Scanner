@@ -819,12 +819,40 @@
     "ZRX/USDT",
     "ZTC/USDT"
   ],
-  "last_run": "2026-11-29T08:49:45.051180+00:00",
-  "alert_history": {},
+  "last_run": "2026-11-29T17:16:29.651040+00:00",
+  "alert_history": {
+    "FIL/USDT": "2026-11-29T17:16:28.154870+00:00"
+  },
   "stats": {
     "wins": 235,
     "losses": 356,
     "expired": 0
   },
-  "pending_outcomes": []
+  "pending_outcomes": [
+    {
+      "symbol": "FIL/USDT",
+      "alert_time": "2026-11-29T17:16:28.154884+00:00",
+      "score": 77,
+      "entry": 0.5172,
+      "sl": 0.51314586,
+      "tp1": 0.52260552,
+      "tp2": 0.52665966,
+      "components": {
+        "rsi_healthy": false,
+        "macd_bullish_cross": false,
+        "bb_squeeze": true,
+        "donchian_breakout": true,
+        "trend_bullish": true,
+        "adl_accumulating": true,
+        "obv_rising": true,
+        "htf_confirmed": false,
+        "golden_cross_bullish": false,
+        "death_cross_active": true,
+        "bullish_divergence": false,
+        "bearish_divergence": true,
+        "rs_leading": true,
+        "early_move": true
+      }
+    }
+  ]
 }
