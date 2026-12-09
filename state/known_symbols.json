@@ -647,6 +647,7 @@
     "STRAX/USDT",
     "STREAM/USDT",
     "STRK/USDT",
+    "STRN/USDT",
     "STX/USDT",
     "SUI/USDT",
     "SUKU/USDT",
@@ -668,6 +669,7 @@
     "TAG/USDT",
     "TAI/USDT",
     "TAIKO/USDT",
+    "TAKE/USDT",
     "TAO/USDT",
     "TEA/USDT",
     "TEL/USDT",
@@ -812,7 +814,7 @@
     "ZRX/USDT",
     "ZTC/USDT"
   ],
-  "last_run": "2026-12-09T04:23:58.513025+00:00",
+  "last_run": "2026-12-09T18:17:40.232628+00:00",
   "alert_history": {},
   "stats": {
     "wins": 237,
