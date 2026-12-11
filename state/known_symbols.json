@@ -539,6 +539,7 @@
     "PORTAL/USDT",
     "PRAI/USDT",
     "PRCL/USDT",
+    "PREDICT/USDT",
     "PRL/USDT",
     "PRO/USDT",
     "PROM/USDT",
@@ -814,12 +815,27 @@
     "ZRX/USDT",
     "ZTC/USDT"
   ],
-  "last_run": "2026-12-11T00:46:46.611139+00:00",
-  "alert_history": {},
+  "last_run": "2026-12-11T15:54:11.102782+00:00",
+  "alert_history": {
+    "ON/USDT": "2026-12-11T15:54:10.526573+00:00"
+  },
   "stats": {
     "wins": 237,
     "losses": 358,
     "expired": 0
   },
-  "pending_outcomes": []
+  "pending_outcomes": [
+    {
+      "symbol": "ON/USDT",
+      "alert_time": "2026-12-11T15:54:10.526583+00:00",
+      "score": null,
+      "entry": 0.0715,
+      "sl": 0.07068097,
+      "tp1": 0.07259204,
+      "tp2": 0.07341107,
+      "components": {
+        "news_catalyst": true
+      }
+    }
+  ]
 }
