@@ -10,7 +10,6 @@
     "AAPLON/USDT",
     "AAPLX/USDT",
     "AAVE/USDT",
-    "ACE/USDT",
     "ACH/USDT",
     "ACN/USDT",
     "ACS/USDT",
@@ -815,27 +814,12 @@
     "ZRX/USDT",
     "ZTC/USDT"
   ],
-  "last_run": "2026-12-11T15:54:11.102782+00:00",
-  "alert_history": {
-    "ON/USDT": "2026-12-11T15:54:10.526573+00:00"
-  },
+  "last_run": "2026-12-12T08:04:59.008715+00:00",
+  "alert_history": {},
   "stats": {
     "wins": 237,
-    "losses": 358,
+    "losses": 359,
     "expired": 0
   },
-  "pending_outcomes": [
-    {
-      "symbol": "ON/USDT",
-      "alert_time": "2026-12-11T15:54:10.526583+00:00",
-      "score": null,
-      "entry": 0.0715,
-      "sl": 0.07068097,
-      "tp1": 0.07259204,
-      "tp2": 0.07341107,
-      "components": {
-        "news_catalyst": true
-      }
-    }
-  ]
+  "pending_outcomes": []
 }
