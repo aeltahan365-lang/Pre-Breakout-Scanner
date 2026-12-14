@@ -422,6 +422,7 @@
     "MERL/USDT",
     "MET/USDT",
     "METADAO/USDT",
+    "METAON/USDT",
     "METAX/USDT",
     "METIS/USDT",
     "MEW/USDT",
@@ -515,6 +516,7 @@
     "PEOPLE/USDT",
     "PEPE/USDT",
     "PHA/USDT",
+    "PHELIX/USDT",
     "PIEVERSE/USDT",
     "PIN/USDT",
     "PIPE/USDT",
@@ -813,12 +815,27 @@
     "ZRX/USDT",
     "ZTC/USDT"
   ],
-  "last_run": "2026-12-14T04:34:25.124910+00:00",
-  "alert_history": {},
+  "last_run": "2026-12-14T21:33:19.824593+00:00",
+  "alert_history": {
+    "IN/USDT": "2026-12-14T21:33:19.029066+00:00"
+  },
   "stats": {
     "wins": 237,
     "losses": 360,
     "expired": 0
   },
-  "pending_outcomes": []
+  "pending_outcomes": [
+    {
+      "symbol": "IN/USDT",
+      "alert_time": "2026-12-14T21:33:19.029084+00:00",
+      "score": null,
+      "entry": 0.016,
+      "sl": 0.015896845,
+      "tp1": 0.01613754,
+      "tp2": 0.016240695,
+      "components": {
+        "news_catalyst": true
+      }
+    }
+  ]
 }
