@@ -270,6 +270,7 @@
     "GAIB/USDT",
     "GALA/USDT",
     "GAS/USDT",
+    "GEN/USDT",
     "GENIUS/USDT",
     "GF/USDT",
     "GHX/USDT",
@@ -815,27 +816,12 @@
     "ZRX/USDT",
     "ZTC/USDT"
   ],
-  "last_run": "2026-12-14T21:33:19.824593+00:00",
-  "alert_history": {
-    "IN/USDT": "2026-12-14T21:33:19.029066+00:00"
-  },
+  "last_run": "2026-12-15T15:39:59.978253+00:00",
+  "alert_history": {},
   "stats": {
     "wins": 237,
-    "losses": 360,
+    "losses": 361,
     "expired": 0
   },
-  "pending_outcomes": [
-    {
-      "symbol": "IN/USDT",
-      "alert_time": "2026-12-14T21:33:19.029084+00:00",
-      "score": null,
-      "entry": 0.016,
-      "sl": 0.015896845,
-      "tp1": 0.01613754,
-      "tp2": 0.016240695,
-      "components": {
-        "news_catalyst": true
-      }
-    }
-  ]
+  "pending_outcomes": []
 }
