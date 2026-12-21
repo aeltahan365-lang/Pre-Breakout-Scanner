@@ -565,7 +565,6 @@
     "QI/USDT",
     "QNT/USDT",
     "QORPO/USDT",
-    "QQQX/USDT",
     "QTUM/USDT",
     "RAIN/USDT",
     "RARI/USDT",
@@ -816,7 +815,7 @@
     "ZRX/USDT",
     "ZTC/USDT"
   ],
-  "last_run": "2026-12-21T01:19:12.862294+00:00",
+  "last_run": "2026-12-21T07:24:44.571955+00:00",
   "alert_history": {},
   "stats": {
     "wins": 242,
