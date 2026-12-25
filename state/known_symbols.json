@@ -453,6 +453,7 @@
     "MTX/USDT",
     "MUBARAK/USDT",
     "MUON/USDT",
+    "MUX/USDT",
     "MYRO/USDT",
     "NAKA/USDT",
     "NAORIS/USDT",
@@ -817,65 +818,12 @@
     "ZRX/USDT",
     "ZTC/USDT"
   ],
-  "last_run": "2026-12-25T01:54:21.819500+00:00",
-  "alert_history": {
-    "SKYAI/USDT": "2026-12-25T01:54:20.291048+00:00"
-  },
+  "last_run": "2026-12-25T08:36:58.650513+00:00",
+  "alert_history": {},
   "stats": {
-    "wins": 242,
+    "wins": 244,
     "losses": 367,
     "expired": 0
   },
-  "pending_outcomes": [
-    {
-      "symbol": "INIT/USDT",
-      "alert_time": "2026-12-24T21:40:18.462520+00:00",
-      "score": 77,
-      "entry": 0.167231,
-      "sl": 0.15978004999999998,
-      "tp1": 0.17716559999999998,
-      "tp2": 0.18461655,
-      "components": {
-        "rsi_healthy": true,
-        "macd_bullish_cross": true,
-        "bb_squeeze": true,
-        "donchian_breakout": false,
-        "trend_bullish": false,
-        "adl_accumulating": true,
-        "obv_rising": true,
-        "htf_confirmed": false,
-        "golden_cross_bullish": false,
-        "death_cross_active": true,
-        "bullish_divergence": false,
-        "bearish_divergence": false,
-        "rs_leading": true,
-        "early_move": false
-      }
-    },
-    {
-      "symbol": "SKYAI/USDT",
-      "alert_time": "2026-12-25T01:54:20.291069+00:00",
-      "score": 75,
-      "entry": 0.07888,
-      "sl": 0.07580360500000001,
-      "tp1": 0.08298186,
-      "tp2": 0.086058255,
-      "components": {
-        "rsi_healthy": true,
-        "macd_bullish_cross": false,
-        "bb_squeeze": true,
-        "donchian_breakout": false,
-        "trend_bullish": false,
-        "adl_accumulating": true,
-        "obv_rising": true,
-        "htf_confirmed": false,
-        "golden_cross_bullish": true,
-        "death_cross_active": false,
-        "bullish_divergence": true,
-        "bearish_divergence": false,
-        "rs_leading": true,
-        "early_move": false
-      }
-    }
-  ]
+  "pending_outcomes": []
 }
